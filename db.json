@@ -1,0 +1,578 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Studente",
+      "level": "A1",
+      "progress": 0,
+      "lastLogin": "2025-04-21T10:00:00.000Z",
+      "lastUpdate": "2025-07-31T12:19:41.975Z"
+    }
+  ],
+  "texts": [
+    {
+      "id": 1,
+      "title": "Mi presento",
+      "content": "Ciao! Mi chiamo Maria e sono italiana. Ho venticinque anni e vivo a Roma. Mi piace leggere libri e ascoltare musica. Studio all'università e lavoro part-time in un bar. Il fine settimana vado spesso al cinema con i miei amici. E tu, come ti chiami? Di dove sei?",
+      "level": "A1",
+      "type": "reading",
+      "summary": "Una semplice presentazione personale",
+      "createdAt": "2025-04-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Una giornata in città",
+      "content": "Oggi ho passato la giornata in centro. Sono uscita di casa alle nove e ho preso l'autobus. Prima sono andata al mercato, dove ho comprato della frutta fresca. Poi ho visitato un museo interessante con una mostra di arte moderna. A mezzogiorno ho pranzato in un piccolo ristorante. Nel pomeriggio ho fatto shopping e ho preso un caffè con un'amica. Sono tornata a casa alle sei, un po' stanca ma felice.",
+      "level": "A2",
+      "type": "reading",
+      "summary": "Racconto di una giornata passata in città",
+      "createdAt": "2025-04-05T14:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Il cambiamento climatico",
+      "content": "Il cambiamento climatico rappresenta una delle sfide più importanti del nostro tempo. Negli ultimi decenni, la temperatura media globale è aumentata a causa delle emissioni di gas serra prodotte dalle attività umane. Questo fenomeno sta provocando lo scioglimento dei ghiacciai, l'innalzamento del livello del mare e l'aumento di eventi meteorologici estremi come siccità e inondazioni. Per affrontare questa crisi, è necessario ridurre le emissioni di carbonio e promuovere fonti di energia rinnovabile. Inoltre, i governi di tutto il mondo dovrebbero collaborare per sviluppare politiche ambientali efficaci. Ognuno di noi può contribuire con piccole azioni quotidiane: utilizzare meno plastica, risparmiare energia e preferire i mezzi pubblici o la bicicletta per gli spostamenti.",
+      "level": "B1",
+      "type": "reading",
+      "summary": "Articolo sul cambiamento climatico e possibili soluzioni",
+      "createdAt": "2025-04-10T11:15:00.000Z"
+    }
+  ],
+  "progress": [
+    {
+      "id": 1682077200000,
+      "userId": 1,
+      "activity": "onboarding_test",
+      "score": 75,
+      "timestamp": "2025-04-21T10:00:00.000Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Italiano per il Ristorante",
+      "description": "Impara l'italiano per situazioni al ristorante. Include dialoghi, vocabolario specifico e esercizi pratici.",
+      "level": "A2",
+      "category": "Conversazione",
+      "author_id": 1,
+      "author_name": "Prof. Mario Rossi",
+      "file_path": "/uploads/courses/1673443200000_1_corso-ristorante.zip",
+      "file_size": 26214400,
+      "file_type": "scorm",
+      "duration_hours": 3.5,
+      "learning_objectives": "Ordinare al ristorante, comprendere il menu, interagire con il cameriere",
+      "status": "approved",
+      "admin_notes": "Corso ben strutturato e appropriato per il livello",
+      "reviewed_by": 1,
+      "reviewed_at": "2025-01-16T10:30:00.000Z",
+      "total_enrollments": 45,
+      "average_rating": 4.5,
+      "total_ratings": 24,
+      "created_at": "2025-01-15T09:00:00.000Z",
+      "updated_at": "2025-01-16T10:30:00.000Z",
+      "published_at": "2025-01-16T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Grammatica Avanzata B2",
+      "description": "Corso completo di grammatica italiana per il livello B2. Copre periodo ipotetico, congiuntivo e costruzioni complesse.",
+      "level": "B2",
+      "category": "Grammatica",
+      "author_id": 1,
+      "author_name": "Dr.ssa Anna Bianchi",
+      "file_path": "/uploads/courses/1675123200000_1_grammatica-b2.zip",
+      "file_size": 18874368,
+      "file_type": "h5p",
+      "duration_hours": 8,
+      "learning_objectives": "Padroneggiare congiuntivo, periodo ipotetico e sintassi complessa",
+      "status": "approved",
+      "admin_notes": "Contenuto eccellente per livello avanzato",
+      "reviewed_by": 1,
+      "reviewed_at": "2025-02-02T14:15:00.000Z",
+      "total_enrollments": 67,
+      "average_rating": 4.8,
+      "total_ratings": 45,
+      "created_at": "2025-02-01T11:30:00.000Z",
+      "updated_at": "2025-02-02T14:15:00.000Z",
+      "published_at": "2025-02-02T14:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Letteratura Italiana Moderna",
+      "description": "Esplorazione dei grandi autori italiani del '900: Calvino, Eco, Moravia. Include analisi dei testi e contesto storico.",
+      "level": "C1",
+      "category": "Letteratura",
+      "author_id": 1,
+      "author_name": "Prof.ssa Elena Rossi",
+      "file_path": "/uploads/courses/1676832000000_1_letteratura-moderna.zip",
+      "file_size": 45875200,
+      "file_type": "scorm",
+      "duration_hours": 12,
+      "learning_objectives": "Analizzare testi letterari, comprendere il contesto storico-culturale, sviluppare pensiero critico",
+      "status": "pending",
+      "admin_notes": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "total_enrollments": 0,
+      "average_rating": 0,
+      "total_ratings": 0,
+      "created_at": "2025-02-20T09:00:00.000Z",
+      "updated_at": "2025-02-20T09:00:00.000Z",
+      "published_at": null
+    },
+    {
+      "id": 4,
+      "title": "Italiano Business Avanzato",
+      "description": "Corso specialistico per l'italiano negli affari. Tratta negoziazione, presentazioni aziendali e comunicazione formale.",
+      "level": "B2",
+      "category": "Business",
+      "author_id": 1,
+      "author_name": "Dott. Marco Verdi",
+      "file_path": "/uploads/courses/1677696000000_1_business-avanzato.zip",
+      "file_size": 32458752,
+      "file_type": "h5p",
+      "duration_hours": 6.5,
+      "learning_objectives": "Comunicazione aziendale efficace, negoziazione, presentazioni professionali",
+      "status": "approved",
+      "admin_notes": "Corso molto pratico e utile per professionisti",
+      "reviewed_by": 1,
+      "reviewed_at": "2025-03-02T16:45:00.000Z",
+      "total_enrollments": 23,
+      "average_rating": 4.7,
+      "total_ratings": 15,
+      "created_at": "2025-03-01T08:15:00.000Z",
+      "updated_at": "2025-03-02T16:45:00.000Z",
+      "published_at": "2025-03-02T16:45:00.000Z"
+    }
+  ],
+  "course_categories": [
+    {
+      "id": 1,
+      "name": "Grammatica",
+      "icon": "book",
+      "description": "Corsi di grammatica italiana",
+      "sort_order": 1,
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "name": "Conversazione",
+      "icon": "message-circle",
+      "description": "Pratica di conversazione e speaking",
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "name": "Cultura",
+      "icon": "globe",
+      "description": "Cultura e tradizioni italiane",
+      "sort_order": 3,
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "name": "Letteratura",
+      "icon": "book-open",
+      "description": "Letteratura italiana e analisi testi",
+      "sort_order": 4,
+      "is_active": true
+    },
+    {
+      "id": 5,
+      "name": "Business",
+      "icon": "briefcase",
+      "description": "Italiano per il lavoro",
+      "sort_order": 5,
+      "is_active": true
+    },
+    {
+      "id": 6,
+      "name": "Preparazione Esami",
+      "icon": "award",
+      "description": "Preparazione CILS, CELI, PLIDA",
+      "sort_order": 6,
+      "is_active": true
+    },
+    {
+      "id": 7,
+      "name": "Pronuncia",
+      "icon": "mic",
+      "description": "Fonetica e pronuncia",
+      "sort_order": 7,
+      "is_active": true
+    },
+    {
+      "id": 8,
+      "name": "Scrittura",
+      "icon": "edit-3",
+      "description": "Tecniche di scrittura",
+      "sort_order": 8,
+      "is_active": true
+    },
+    {
+      "id": 9,
+      "name": "Corsi Speciali",
+      "icon": "star",
+      "description": "Contenuti esclusivi e sperimentali",
+      "sort_order": 9,
+      "is_active": true
+    }
+  ],
+  "course_enrollments": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "course_id": 1,
+      "progress_percentage": 65,
+      "current_lesson": "lezione_3",
+      "completed_lessons": [
+        "lezione_1",
+        "lezione_2"
+      ],
+      "is_completed": false,
+      "completed_at": null,
+      "student_rating": null,
+      "student_review": null,
+      "enrolled_at": "2025-02-01T10:00:00.000Z",
+      "last_accessed": "2025-02-10T15:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "course_id": 2,
+      "progress_percentage": 100,
+      "current_lesson": "lezione_finale",
+      "completed_lessons": [
+        "lezione_1",
+        "lezione_2",
+        "lezione_3",
+        "lezione_4",
+        "lezione_5"
+      ],
+      "is_completed": true,
+      "completed_at": "2025-03-15T14:20:00.000Z",
+      "student_rating": 5,
+      "student_review": "Corso eccellente! Molto chiaro e ben strutturato.",
+      "enrolled_at": "2025-02-15T09:00:00.000Z",
+      "last_accessed": "2025-03-15T14:20:00.000Z"
+    }
+  ],
+  "testi_letterari": [
+    {
+      "id": 1,
+      "title": "Il gabbiano Jonathan Livingston",
+      "author": "Richard Bach",
+      "year": "1970",
+      "period": "Contemporaneo",
+      "genre": "prosa",
+      "level": "B1",
+      "difficulty_level": 2,
+      "description": "Una favola moderna sulla ricerca della perfezione e della libertà attraverso la metafora del volo.",
+      "full_text": "Il testo completo dell'opera...",
+      "literary_analysis": "Analisi letteraria del testo, temi principali, stile narrativo...",
+      "main_themes": [
+        "libertà",
+        "perfezione",
+        "crescita personale",
+        "società vs individuo"
+      ],
+      "keywords": [
+        "volo",
+        "gabbiano",
+        "libertà",
+        "ricerca",
+        "perfezione"
+      ],
+      "excerpt": "C'era una volta un gabbiano di nome Jonathan Livingston...",
+      "author_bio": "Breve biografia dell'autore e contesto storico-letterario",
+      "educational_notes": "Note didattiche per i docenti su come utilizzare il testo",
+      "target_audience": "Studenti livello B1-B2, adatto per discussioni sui valori personali",
+      "estimated_reading_time": 45,
+      "word_count": 2500,
+      "created_by": "prof.rossi@linguakai.it",
+      "created_at": "2024-12-15T10:30:00Z",
+      "updated_at": "2024-12-15T10:30:00Z",
+      "status": "approved",
+      "moderation_notes": "Testo approvato per l'uso didattico",
+      "tags": [
+        "narrativa",
+        "filosofia",
+        "crescita",
+        "contemporaneo"
+      ],
+      "language": "italiano",
+      "region": "universale",
+      "cultural_context": "Testo tradotto ma con temi universali, adatto al contesto NAI",
+      "discussion_questions": [
+        "Cosa rappresenta il volo per Jonathan?",
+        "Come si relaziona la storia con la tua esperienza di apprendimento?",
+        "Quali paralleli vedi tra Jonathan e l'integrazione in una nuova cultura?"
+      ],
+      "vocabulary_focus": [
+        {
+          "word": "perfezione",
+          "definition": "Lo stato di essere completo e senza difetti",
+          "example": "Jonathan cercava la perfezione nel volo"
+        },
+        {
+          "word": "stormo",
+          "definition": "Gruppo di uccelli che volano insieme",
+          "example": "Il giovane gabbiano fu cacciato dallo stormo"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "comprehension",
+          "question": "Perché Jonathan viene allontanato dal suo stormo?",
+          "options": [
+            "Per la sua disobbedienza",
+            "Per il suo desiderio di perfezione",
+            "Per la sua età"
+          ],
+          "correct_answer": 1
+        }
+      ],
+      "multimedia_resources": [
+        {
+          "type": "audio",
+          "url": "/audio/jonathan_excerpt.mp3",
+          "description": "Lettura drammatizzata del primo capitolo"
+        }
+      ],
+      "related_texts": [
+        2,
+        5
+      ],
+      "difficulty_indicators": {
+        "vocabulary": "intermedio",
+        "syntax": "semplice",
+        "concepts": "complessi"
+      },
+      "accessibility": {
+        "dyslexia_friendly": true,
+        "large_print_available": true,
+        "audio_version": true
+      }
+    }
+  ],
+  "literature_categories": [
+    {
+      "id": 1,
+      "name": "Narrativa Contemporanea",
+      "description": "Testi di narrativa del XX e XXI secolo",
+      "color": "#3B82F6"
+    },
+    {
+      "id": 2,
+      "name": "Poesia Moderna",
+      "description": "Componimenti poetici moderni e contemporanei",
+      "color": "#10B981"
+    },
+    {
+      "id": 3,
+      "name": "Classici Italiani",
+      "description": "Opere fondamentali della letteratura italiana",
+      "color": "#F59E0B"
+    },
+    {
+      "id": 4,
+      "name": "Letteratura NAI",
+      "description": "Testi specificamente selezionati per nuovi arrivati in Italia",
+      "color": "#EF4444"
+    }
+  ],
+  "literature_authors": [
+    {
+      "id": 1,
+      "name": "Richard Bach",
+      "birth_year": 1936,
+      "nationality": "Americana",
+      "biography": "Scrittore e aviatore americano, famoso per opere di narrativa filosofica",
+      "major_works": [
+        "Il gabbiano Jonathan Livingston",
+        "Illusioni"
+      ],
+      "literary_movement": "Narrativa filosofica contemporanea"
+    }
+  ],
+  "literature_moderation": [
+    {
+      "id": 1,
+      "text_id": 1,
+      "moderator_id": "admin@linguakai.it",
+      "status": "approved",
+      "reviewed_at": "2024-12-15T11:00:00Z",
+      "notes": "Testo appropriato per il target, linguaggio accessibile per B1",
+      "quality_score": 4.5,
+      "educational_value": 5,
+      "language_appropriateness": 4,
+      "cultural_sensitivity": 5
+    }
+  ],
+  "reading_progress": [
+    {
+      "id": 1,
+      "user_id": "student123",
+      "text_id": 1,
+      "progress_percentage": 75,
+      "last_position": 1875,
+      "started_at": "2024-12-14T09:00:00Z",
+      "last_read_at": "2024-12-15T14:30:00Z",
+      "completed": false,
+      "reading_time_minutes": 32,
+      "comprehension_score": 8.5,
+      "notes": "Difficoltà con alcuni termini filosofici"
+    }
+  ],
+  "text_reviews": [
+    {
+      "id": 1,
+      "text_id": 1,
+      "user_id": "student123",
+      "rating": 4,
+      "review": "Storia molto bella e motivante. Il linguaggio è comprensibile.",
+      "helpful_votes": 3,
+      "created_at": "2024-12-15T16:00:00Z"
+    }
+  ],
+  "waifu_avatars": [
+    {
+      "id": "waifu_user_1752831814742_1752832909584",
+      "userId": "user_1752831814742",
+      "predictionId": "fg1npcewfsrj20cr3kwr5aenyg",
+      "imageUrls": [
+        "https://replicate.delivery/yhqm/BQpaRf2Cc20Kc6mhXeljRlV9pjXfIeUHpeUQftOFWmAPiNfgKA/out-0.png"
+      ],
+      "primaryUrl": "https://replicate.delivery/yhqm/BQpaRf2Cc20Kc6mhXeljRlV9pjXfIeUHpeUQftOFWmAPiNfgKA/out-0.png",
+      "userLevel": "B2",
+      "prompt": "advanced anime warrior, blue belt, graceful combat stance, wind effects, dramatic lighting, traditional anime style, clean lines, soft colors, powerful, elegant, mastery, cinematic, high quality, detailed, masterpiece, anime style",
+      "style": "classic",
+      "generatedAt": "2025-07-18T10:01:49.584Z",
+      "cost": 0.001,
+      "replicateData": {
+        "status": "succeeded",
+        "metrics": {
+          "predict_time": 3.460662087
+        }
+      }
+    },
+    {
+      "id": "waifu_user_1752831814742_1752853454117",
+      "userId": "user_1752831814742",
+      "predictionId": "90n8kbqrhsrj40cr3rt905xz84",
+      "imageUrls": [
+        "https://replicate.delivery/yhqm/lbJ4eLs7Lc34ekxGKggetyUXBKrIR0PeAFh9uDEK6ZrbcHIUB/out-0.png"
+      ],
+      "primaryUrl": "https://replicate.delivery/yhqm/lbJ4eLs7Lc34ekxGKggetyUXBKrIR0PeAFh9uDEK6ZrbcHIUB/out-0.png",
+      "userLevel": "B2",
+      "prompt": "advanced anime warrior, blue belt, graceful combat stance, wind effects, dramatic lighting, black and white manga style, detailed shading, dynamic, powerful, elegant, mastery, cinematic, high quality, detailed, masterpiece, anime style",
+      "style": "manga",
+      "generatedAt": "2025-07-18T15:44:14.117Z",
+      "cost": 0.001,
+      "replicateData": {
+        "status": "succeeded",
+        "metrics": {
+          "predict_time": 1.639095238
+        }
+      }
+    },
+    {
+      "id": "waifu_user_1752831814742_1752854635157",
+      "userId": "user_1752831814742",
+      "predictionId": "5h7gfwaq5hrj20cr3s3by7zkg4",
+      "imageUrls": [
+        "https://replicate.delivery/yhqm/M1Rd7GUF8G67OtwChLspXiKRvkR2Z5gYKBjooETSbq0ZigQF/out-0.png"
+      ],
+      "primaryUrl": "https://replicate.delivery/yhqm/M1Rd7GUF8G67OtwChLspXiKRvkR2Z5gYKBjooETSbq0ZigQF/out-0.png",
+      "userLevel": "B2",
+      "prompt": "advanced anime warrior, blue belt, graceful combat stance, wind effects, dramatic lighting, traditional anime style, clean lines, soft colors, powerful, elegant, mastery, cinematic, high quality, detailed, masterpiece, anime style",
+      "style": "classic",
+      "generatedAt": "2025-07-18T16:03:55.157Z",
+      "cost": 0.001,
+      "replicateData": {
+        "status": "succeeded",
+        "metrics": {
+          "predict_time": 3.143356012
+        }
+      }
+    },
+    {
+      "id": "waifu_user_1752831814742_1752855000780",
+      "userId": "user_1752831814742",
+      "predictionId": "277egcctwhrj60cr3s5sb9gjr8",
+      "imageUrls": [
+        "https://replicate.delivery/yhqm/Nf8UAlGK3110XSZliOItEWt93vuRSeGCMEQVxNu18hGQPCCVA/out-0.png"
+      ],
+      "primaryUrl": "https://replicate.delivery/yhqm/Nf8UAlGK3110XSZliOItEWt93vuRSeGCMEQVxNu18hGQPCCVA/out-0.png",
+      "userLevel": "B2",
+      "prompt": "advanced anime warrior, blue belt, graceful combat stance, wind effects, dramatic lighting, traditional anime style, clean lines, soft colors, powerful, elegant, mastery, cinematic, high quality, detailed, masterpiece, anime style",
+      "style": "classic",
+      "generatedAt": "2025-07-18T16:10:00.780Z",
+      "cost": 0.001,
+      "replicateData": {
+        "status": "succeeded",
+        "metrics": {
+          "predict_time": 3.066601153
+        }
+      }
+    },
+    {
+      "id": "waifu_user_1752831814742_1752859737146",
+      "userId": "user_1752831814742",
+      "predictionId": "gbsj2vpm9nrma0cr3tab10r4tr",
+      "imageUrls": [
+        "https://replicate.delivery/xezq/vPgGBfzHbfpGWEW6h87Tj1hrfUyWec1D5BGdW9f4lNu5JbQoC/out-0.webp"
+      ],
+      "primaryUrl": "https://replicate.delivery/xezq/vPgGBfzHbfpGWEW6h87Tj1hrfUyWec1D5BGdW9f4lNu5JbQoC/out-0.webp",
+      "userLevel": "B2",
+      "prompt": "advanced anime warrior, blue belt, graceful combat stance, wind effects, dramatic lighting, traditional anime style, clean lines, soft colors, powerful, elegant, mastery, cinematic, high quality, detailed, masterpiece, anime style",
+      "style": "classic",
+      "generatedAt": "2025-07-18T17:28:57.146Z",
+      "cost": 0.001,
+      "replicateData": {
+        "status": "succeeded",
+        "metrics": {
+          "image_count": 1,
+          "predict_time": 0.531561641
+        }
+      }
+    },
+    {
+      "id": "waifu_user_1752831814742_1752859767298",
+      "userId": "user_1752831814742",
+      "predictionId": "jzncfb2efdrma0cr3tarkpk4d8",
+      "imageUrls": [
+        "https://replicate.delivery/xezq/FWSKG7Fx4DpWGpWPqHM8XkRmjtZgzV4sFGGbcNd7QHib2gQF/out-0.webp"
+      ],
+      "primaryUrl": "https://replicate.delivery/xezq/FWSKG7Fx4DpWGpWPqHM8XkRmjtZgzV4sFGGbcNd7QHib2gQF/out-0.webp",
+      "userLevel": "B2",
+      "prompt": "advanced anime warrior, blue belt, graceful combat stance, wind effects, dramatic lighting, black and white manga style, detailed shading, dynamic, powerful, elegant, mastery, cinematic, high quality, detailed, masterpiece, anime style",
+      "style": "manga",
+      "generatedAt": "2025-07-18T17:29:27.298Z",
+      "cost": 0.001,
+      "replicateData": {
+        "status": "succeeded",
+        "metrics": {
+          "image_count": 1,
+          "predict_time": 0.534606109
+        }
+      }
+    }
+  ],
+  "avatars": [
+    {
+      "id": "waifu_user_1752831814742_1752859767298",
+      "userId": "user_1752831814742",
+      "avatarUrl": "https://replicate.delivery/xezq/FWSKG7Fx4DpWGpWPqHM8XkRmjtZgzV4sFGGbcNd7QHib2gQF/out-0.webp",
+      "avatarImageUrl": "https://replicate.delivery/xezq/FWSKG7Fx4DpWGpWPqHM8XkRmjtZgzV4sFGGbcNd7QHib2gQF/out-0.webp",
+      "level": "B2",
+      "customizations": {
+        "style": "manga"
+      },
+      "version": "waifu_diffusion_v1",
+      "createdAt": "2025-07-18T17:29:27.298Z",
+      "updatedAt": "2025-07-18T17:29:27.298Z"
+    }
+  ]
+}
